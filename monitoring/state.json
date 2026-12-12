@@ -1,11 +1,13 @@
 {
   "version": 1,
-  "lastRunAt": "2026-02-11T00:09:33.195Z",
+  "lastRunAt": "2026-12-12T06:57:54.015Z",
   "hashes": {
-    "pt-tax": "825178e5a8dfa9abb6d7b57130a92ca78dcc7274865e02afcb0fca29be256b49",
-    "es-tax": "4e12885be429f5d7dc445b8af49933f709617d5db88972a0288ef21e8e8261c5",
-    "uk-skilled-worker": "29c9974bba935e65bb6791efbccf068d19f10e2876c9e0e058609e49a284d4ce",
-    "mt-residency": "99f87707d6466bd0381d562bc2c33f00a0a842905b130aa36d75f49683e7648d",
-    "pa-immigration": "0841368b2674687059aa572fe2ed1dc3d066ba38693c74b2da2b110416af859a"
+    "pt-tax": "8db902b8fe89fc3fdb0ecb3f66c4c2d66324c8ab15adbd1652c8a32c5d692b17",
+    "es-tax": "cc9586291edcb63fb299fe4da3ecb8887d912d6426d4f5cd8e7ddb8da90e72ad",
+    "uk-skilled-worker": "a43f046ecb07aea630f88650d3d715757e5c1ba81072f86118a897c7d99c8a33",
+    "mt-residency": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pa-immigration": "7472f5dff5b0d6ae1eff6759ccbff3e648b81a875b9073a6c330c3fffc3939a5",
+    "es-immigration": "7045429f36ec69f5068407554f4651af8db838715ef00d127004891b65fb342c",
+    "ca-ircc": "997cce6c4df6800936b527378587c2dfdf5c51ffab0ffff6d0e486f626a2a782"
   }
 }
